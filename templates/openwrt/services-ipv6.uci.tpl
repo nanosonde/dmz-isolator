@@ -1,0 +1,13 @@
+set dhcp.dmz_uplink=dhcp
+set dhcp.dmz_uplink.interface='dmz_uplink'
+set dhcp.dmz_uplink.master='1'
+set dhcp.dmz_uplink.ra='relay'
+set dhcp.dmz_uplink.ndp='disabled'
+set dhcp.dmz_uplink.dhcpv6='disabled'
+set dhcp.dmz_uplink.dhcpv4='disabled'
+set dhcp.dmz=dhcp
+set dhcp.dmz.interface='dmz'
+set dhcp.dmz.ra='relay'
+set dhcp.dmz.ndp='disabled'
+set dhcp.dmz.dhcpv6='disabled'
+set dhcp.dmz.dhcpv4='disabled'

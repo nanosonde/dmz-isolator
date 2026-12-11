@@ -1,0 +1,48 @@
+/* dmz-isolator: small additions on top of Material */
+
+:root {
+  --dmz-zone-home: #2e7d32;
+  --dmz-zone-mgmt:  #1565c0;
+  --dmz-zone-dmz:   #c62828;
+}
+
+/* Hero block on the start page */
+.dmz-hero {
+  padding: 1.6rem 1.8rem;
+  margin: 0 0 1.6rem;
+  border-radius: .6rem;
+  background: linear-gradient(135deg, var(--md-primary-fg-color) 0%, #00897b 100%);
+  color: #fff;
+}
+.dmz-hero h1 { color: #fff; margin: 0 0 .2rem; font-weight: 700; }
+.dmz-hero .tagline { font-size: 1.05rem; font-weight: 600; letter-spacing: .01em; margin: 0 0 .6rem; opacity: 1; }
+.dmz-hero p  { margin: .3rem 0 0; font-size: .85rem; opacity: .95; }
+.dmz-hero .md-button { color: #fff; border-color: #fff; margin: .8rem .4rem 0 0; }
+.dmz-hero .md-button--primary { background: #fff; color: var(--md-primary-fg-color); }
+
+/* Zone badges used in tables and text */
+.zone {
+  display: inline-block; padding: 0 .45em; border-radius: .25em;
+  font-size: .75em; font-weight: 700; color: #fff; letter-spacing: .02em;
+  font-family: var(--md-code-font-family);
+}
+.zone.home { background: var(--dmz-zone-home); }
+.zone.mgmt  { background: var(--dmz-zone-mgmt); }
+.zone.dmz   { background: var(--dmz-zone-dmz); }
+
+/* Step header: "Step 3.2" pill */
+.step {
+  display: inline-block; padding: .05em .55em; margin-right: .4em;
+  border-radius: 1em; font-size: .7em; font-weight: 700; vertical-align: middle;
+  background: var(--md-accent-fg-color); color: var(--md-accent-bg-color);
+}
+
+/* "Expected result" boxes read a little tighter */
+.md-typeset .admonition.success p, .md-typeset details.success p { margin: .4em 0; }
+
+/* Wider tables don't squash */
+.md-typeset table:not([class]) { font-size: .72rem; }
+.md-typeset table:not([class]) td { vertical-align: top; }
+
+/* UI / CLI tab labels a bit bolder */
+.md-typeset .tabbed-labels > label { font-weight: 700; }

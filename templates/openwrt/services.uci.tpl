@@ -1,0 +1,13 @@
+set dropbear.@dropbear[0].Interface='lan'
+delete uhttpd.main.listen_http
+delete uhttpd.main.listen_https
+add_list uhttpd.main.listen_http='$ROUTER_LAN_IP:80'
+add_list uhttpd.main.listen_https='$ROUTER_LAN_IP:443'
+set dhcp.lan=dhcp
+set dhcp.lan.interface='lan'
+set dhcp.lan.ignore='1'
+set dhcp.lan.dhcpv6='disabled'
+set dhcp.lan.ra='disabled'
+delete dhcp.@dnsmasq[0].interface
+add_list dhcp.@dnsmasq[0].interface='lan'
+set dhcp.@dnsmasq[0].nonwildcard='1'

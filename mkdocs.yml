@@ -1,0 +1,101 @@
+site_name: dmz-isolator
+site_url: https://nanosonde.github.io/dmz-isolator/
+site_description: >-
+  One VM in the DMZ. One NAT. Zero view of your LAN. Expose one Proxmox VM
+  behind a FritzBox without double NAT, while it can't see your home network.
+repo_name: nanosonde/dmz-isolator
+repo_url: https://github.com/nanosonde/dmz-isolator
+edit_uri: edit/main/docs/
+copyright: >-
+  MIT licensed, no warranty. Not affiliated with FRITZ!/AVM, Proxmox or OpenWrt.
+  <a href="/dmz-isolator/disclaimer/">Disclaimer and trademarks</a>
+
+theme:
+  name: material
+  icon:
+    logo: material/shield-lock-outline
+  favicon: assets/favicon.svg
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: teal
+      toggle: { icon: material/weather-night, name: Dark mode }
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: teal
+      toggle: { icon: material/weather-sunny, name: Light mode }
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.sections
+    - navigation.expand
+    - navigation.footer
+    - navigation.top
+    - toc.follow
+    - content.tabs.link
+    - content.code.copy
+    - content.code.annotate
+    - search.highlight
+    - content.tooltips
+
+extra_css:
+  - assets/extra.css
+
+nav:
+  - Home: index.md
+  - How it works: concepts.md
+  - Before you start: prerequisites.md
+  - Setup:
+      - 1. Plan your values: setup/01-plan.md
+      - 2. FritzBox: setup/02-fritzbox.md
+      - 3. OpenWrt router: setup/03-router.md
+      - 4. Proxmox host: setup/04-proxmox.md
+      - 5. The VM: setup/05-vm.md
+      - 6. Port forwards: setup/06-port-forwards.md
+      - 7. Admin access: setup/07-admin-access.md
+      - 8. IPv6 (optional): setup/08-ipv6.md
+  - Verify: verify.md
+  - Troubleshooting: troubleshooting.md
+  - Design decisions: design.md
+  - Reference: reference.md
+  - Disclaimer: disclaimer.md
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - md_in_html
+  - def_list
+  - tables
+  - footnotes
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets:
+      base_path: ["."]
+      check_paths: true
+      auto_append: ["includes/abbreviations.md"]
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+
+validation:
+  anchors: warn
+  links:
+    unrecognized_links: warn
